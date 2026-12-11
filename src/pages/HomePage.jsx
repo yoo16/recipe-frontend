@@ -19,7 +19,7 @@ export default function HomePage() {
 
   return (
     <div className="home">
-      <HeroCarousel recipes={status === "success" ? data.slice(0, 5) : []}>
+      <HeroCarousel>
         <h1 className="home-hero__title">今日のごはん、何にしよう？</h1>
         <p className="home-hero__lead">写真を見ながら、今日作る一品を決めましょう。</p>
       </HeroCarousel>

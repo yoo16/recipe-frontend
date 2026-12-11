@@ -15,9 +15,8 @@
 
 .hero-carousel__bar {
   position: absolute; z-index: 1; left: var(--space-3); right: var(--space-3); bottom: var(--space-3);
-  display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); flex-wrap: wrap;
+  display: flex; justify-content: flex-end; align-items: center; gap: var(--space-3); flex-wrap: wrap;
 }
-.hero-carousel__caption { color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 .hero-carousel__controls { display: flex; align-items: center; gap: var(--space-2); }
 .hero-carousel__pause {
   width: 32px; height: 32px; border-radius: 50%; border: 1px solid #fff; background: rgba(0, 0, 0, 0.35);
@@ -27,7 +26,7 @@
   width: 12px; height: 12px; padding: 0; border-radius: 50%; border: 1px solid #fff; background: transparent; cursor: pointer;
 }
 .hero-carousel__dot.is-active { background: #fff; }
-.hero-carousel__pause:focus-visible, .hero-carousel__dot:focus-visible, .hero-carousel__caption:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.hero-carousel__pause:focus-visible, .hero-carousel__dot:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 
 @media (prefers-reduced-motion: reduce) { .hero-carousel__slide { transition: none; } }
 @media (max-width: 600px) { .home-hero--carousel { min-height: 300px; } }
