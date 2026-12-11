@@ -1,0 +1,12 @@
+.icon { flex: none; vertical-align: -0.15em; }
+
+.site-main { max-width: var(--content-max); margin: 0 auto; padding: var(--space-4) var(--space-3) 48px; }
+.page-title { font-size: 2.5rem; font-weight: 800; margin: var(--space-3) 0 var(--space-4); }
+.recipe-grid {
+  list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-4);
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
+@media (max-width: 600px) {
+  .recipe-grid { grid-template-columns: 1fr; }
+  .page-title { font-size: 1.75rem; }
+}

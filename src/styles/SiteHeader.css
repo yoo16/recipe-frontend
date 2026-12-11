@@ -1,0 +1,45 @@
+.site-header { border-bottom: 2px solid var(--color-accent); }
+.site-header__inner {
+  max-width: var(--content-max); margin: 0 auto;
+  padding: var(--space-4) var(--space-3);
+  display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); flex-wrap: wrap;
+}
+.site-header__title { display: inline-flex; align-items: center; gap: var(--space-2); font-size: 2.25rem; font-weight: 800; letter-spacing: 0.02em; color: var(--color-text); text-decoration: none; }
+.site-menu { display: flex; align-items: center; justify-content: flex-end; gap: var(--space-4); flex: 1; flex-wrap: wrap; }
+.site-nav { display: flex; gap: var(--space-1); }
+.site-nav__link {
+  padding: 8px var(--space-3); border-radius: 8px; font-weight: 700; font-size: 1.05rem;
+  color: var(--color-text); text-decoration: none; border-bottom: 3px solid transparent;
+}
+.site-nav__link:hover { background: var(--color-accent-soft); }
+.site-nav__link.active { color: var(--color-accent); border-bottom-color: var(--color-accent); border-radius: 8px 8px 0 0; }
+.site-search {
+  position: relative; display: flex; flex: 0 1 360px;
+  border: 1px solid var(--color-border); border-radius: 8px; overflow: hidden; background: var(--color-surface);
+}
+.site-search__icon { display: grid; place-items: center; padding-left: var(--space-3); color: var(--color-muted); font-size: 1.4rem; }
+.site-search__input {
+  flex: 1; min-width: 0; padding: 12px var(--space-3) 12px var(--space-2);
+  border: 0; background: transparent; font: inherit; font-size: 1.05rem;
+}
+.site-search__input:focus-visible { outline-offset: -3px; }
+.site-search__button {
+  padding: 0 var(--space-4); border: 0; background: var(--color-accent); color: #fff; font-weight: 700; font-size: 1.05rem;
+}
+.menu-button {
+  display: none; padding: var(--space-1); border: 0; background: transparent;
+  color: var(--color-accent); font-size: 1.75rem; line-height: 1;
+}
+@media (max-width: 600px) {
+  .site-header__inner { padding: var(--space-3); }
+  .site-header__title { font-size: 1.5rem; }
+  .site-header__logo { width: 32px; height: 32px; }
+  .site-header__inner { flex-wrap: wrap; }
+  .menu-button { display: block; }
+  .site-menu { display: none; flex-basis: 100%; flex-direction: column; align-items: stretch; gap: var(--space-3); }
+  .site-header--open .site-menu { display: flex; }
+  .site-nav { flex-direction: column; }
+  .site-nav__link { border-bottom: 0; border-left: 3px solid transparent; border-radius: 0; }
+  .site-nav__link.active { border-left-color: var(--color-accent); border-radius: 0; }
+  .site-search { flex-basis: auto; }
+}

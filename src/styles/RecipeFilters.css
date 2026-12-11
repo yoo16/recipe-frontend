@@ -1,0 +1,17 @@
+.recipe-filters { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-bottom: var(--space-4); }
+.recipe-filters__chip, .recipe-filters__clear {
+  display: inline-flex; align-items: center; gap: var(--space-2);
+  padding: 10px 20px; border-radius: 10px; font-size: 1.15rem;
+  border: 1px solid var(--color-border); background: var(--color-surface); color: var(--color-text);
+}
+.recipe-filters__chip[aria-pressed="true"] {
+  background: var(--color-accent-soft); border-color: var(--color-accent); font-weight: 700;
+}
+.recipe-filters__chip .icon { font-size: 1.4rem; }
+.recipe-filters__clear { border-color: var(--color-text); }
+.recipe-filters__count { margin: 0 0 var(--space-3); font-size: 1.2rem; }
+@media (max-width: 600px) {
+  .recipe-filters { gap: var(--space-2); }
+  .recipe-filters__chip, .recipe-filters__clear { padding: 6px 14px; font-size: 1rem; }
+  .recipe-filters__count { font-size: 1rem; }
+}

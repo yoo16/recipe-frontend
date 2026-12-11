@@ -1,0 +1,1 @@
+.recipe-image { display: block; width: 100%; aspect-ratio: var(--card-image-ratio); object-fit: cover; background: var(--color-border); }

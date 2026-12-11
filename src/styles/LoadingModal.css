@@ -1,0 +1,20 @@
+.loading-modal {
+  position: fixed; inset: 0; z-index: 1000;
+  display: grid; place-items: center;
+  background: rgba(251, 247, 238, 0.92);
+  opacity: 0; visibility: hidden; pointer-events: none;
+  transition: opacity 0.25s ease, visibility 0s linear 0.25s;
+}
+.loading-modal.is-visible {
+  opacity: 1; visibility: visible; pointer-events: auto;
+  transition: opacity 0.2s ease;
+}
+.loading-modal__logo { width: 96px; height: auto; animation: loading-modal-pulse 1.2s ease-in-out infinite; }
+@keyframes loading-modal-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.12); opacity: 0.7; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .loading-modal, .loading-modal.is-visible { transition: none; }
+  .loading-modal__logo { animation: none; }
+}
